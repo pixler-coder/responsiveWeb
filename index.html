@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Red Glass-Brutalist navigation — a fusion of Apple's frosted glass and raw brutalist design with a pure red, black, and white palette.">
+  <title>BRUT.NAV — Red Glass-Brutalist Navigation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- NAVIGATION — Glass + Brutalist -->
+  <!-- ═══════════════════════════════════════════ -->
+  <header id="navbar" class="navbar" role="banner">
+    <nav class="navbar__inner" role="navigation" aria-label="Main navigation">
+      <a href="#hero" class="navbar__logo" id="nav-logo" aria-label="BRUT.NAV home">
+        <span class="navbar__logo-icon" aria-hidden="true">■</span>
+        <span class="navbar__logo-text">BRUT<span class="red">.</span>NAV</span>
+      </a>
+
+      <ul class="navbar__links" id="nav-links" role="menubar">
+        <li role="none"><a href="#hero" class="navbar__link active" role="menuitem" id="nav-link-home">HOME</a></li>
+        <li role="none"><a href="#manifesto" class="navbar__link" role="menuitem" id="nav-link-manifesto">MANIFESTO</a></li>
+        <li role="none"><a href="#features" class="navbar__link" role="menuitem" id="nav-link-features">FEATURES</a></li>
+        <li role="none"><a href="#showcase" class="navbar__link" role="menuitem" id="nav-link-showcase">SHOWCASE</a></li>
+        <li role="none"><a href="#testimonials" class="navbar__link" role="menuitem" id="nav-link-testimonials">VOICES</a></li>
+        <li role="none"><a href="#contact" class="navbar__link navbar__link--cta" role="menuitem" id="nav-link-contact">JOIN ↗</a></li>
+      </ul>
+
+      <button class="navbar__hamburger" id="nav-hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="navbar__hamburger-line"></span>
+        <span class="navbar__hamburger-line"></span>
+        <span class="navbar__hamburger-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- HERO -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="hero" class="section hero">
+    <div class="hero__bg">
+      <div class="hero__grid-lines"></div>
+      <div class="hero__noise"></div>
+      <div class="hero__red-block hero__red-block--1"></div>
+      <div class="hero__red-block hero__red-block--2"></div>
+    </div>
+    <div class="container hero__content">
+      <div class="hero__label">
+        <span class="red">●</span> SCROLL-AWARE · GLASS · BRUTALIST
+      </div>
+      <h1 class="hero__title">
+        RAW GLASS<span class="red">.</span><br>
+        SHARP EDGES<span class="red">.</span><br>
+        <span class="red">RED</span> SIGNAL<span class="red">.</span>
+      </h1>
+      <p class="hero__subtitle">
+        A fixed navigation menu that fuses Apple's frosted-glass translucency with the uncompromising rawness of web brutalism. Scroll down to see the navbar transform.
+      </p>
+      <div class="hero__actions">
+        <a href="#manifesto" class="btn btn--primary" id="hero-cta-read">READ MANIFESTO →</a>
+        <a href="#features" class="btn btn--ghost" id="hero-cta-explore">EXPLORE</a>
+      </div>
+      <div class="hero__scroll-cue" aria-hidden="true">
+        <span class="hero__scroll-arrow">↓</span>
+        <span>SCROLL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- MANIFESTO -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="manifesto" class="section manifesto">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">001 — MANIFESTO</span>
+        <h2 class="section__title">DESIGN SHOULD<br>NEVER WHISPER<span class="red">.</span></h2>
+        <p class="section__desc">We reject the bland. We reject the safe. This navigation system is built on contradiction — the elegance of glass layered over the brutality of raw structure. It doesn't ask for attention. It demands it.</p>
+      </div>
+      <div class="manifesto__grid">
+        <div class="manifesto__card">
+          <div class="manifesto__card-number">01</div>
+          <h3>THE GLASS</h3>
+          <p>Semi-transparent, blurred backgrounds borrowed from Apple's design language. Content flows softly underneath — depth without noise.</p>
+        </div>
+        <div class="manifesto__card">
+          <div class="manifesto__card-number">02</div>
+          <h3>THE BRUTALISM</h3>
+          <p>Thick black borders. Hard, unblurred drop-shadows. Exposed structure. No rounded corners, no gradients, no compromise.</p>
+        </div>
+        <div class="manifesto__card">
+          <div class="manifesto__card-number">03</div>
+          <h3>THE RED</h3>
+          <p>Pure #E60000. Used sparingly but aggressively — on active states, icons, and hover inversions. It signals action and urgency.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- FEATURES -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="features" class="section features">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">002 — FEATURES</span>
+        <h2 class="section__title">BUILT FOR<br>BRUTALITY<span class="red">.</span></h2>
+        <p class="section__desc">Every interaction is deliberate. Every pixel is placed with purpose. No decoration — only function.</p>
+      </div>
+      <div class="features__grid">
+        <article class="feature-card" id="feature-fixed">
+          <div class="feature-card__icon" aria-hidden="true">⊞</div>
+          <h3 class="feature-card__title">FIXED POSITION</h3>
+          <p class="feature-card__desc">Pinned to the viewport. Always present. Always accessible. Zero scroll-to-top friction.</p>
+        </article>
+        <article class="feature-card" id="feature-glass">
+          <div class="feature-card__icon" aria-hidden="true">◇</div>
+          <h3 class="feature-card__title">FROSTED GLASS</h3>
+          <p class="feature-card__desc">backdrop-filter: blur(16px) creates the Apple-style translucent layer. Content breathes underneath.</p>
+        </article>
+        <article class="feature-card" id="feature-scroll">
+          <div class="feature-card__icon" aria-hidden="true">↕</div>
+          <h3 class="feature-card__title">SCROLL-AWARE</h3>
+          <p class="feature-card__desc">Background opacity increases and a harsh drop-shadow appears when you scroll past 50px. Legibility guaranteed.</p>
+        </article>
+        <article class="feature-card" id="feature-hover">
+          <div class="feature-card__icon" aria-hidden="true">◼</div>
+          <h3 class="feature-card__title">HOVER INVERSION</h3>
+          <p class="feature-card__desc">Links flip to solid black backgrounds with red text on hover. Zero ambiguity — you know it's clickable.</p>
+        </article>
+        <article class="feature-card" id="feature-responsive">
+          <div class="feature-card__icon" aria-hidden="true">≡</div>
+          <h3 class="feature-card__title">BRUTALIST MOBILE</h3>
+          <p class="feature-card__desc">A thick, red hamburger toggle replaces traditional icons. The mobile overlay maintains the glass-brutal styling.</p>
+        </article>
+        <article class="feature-card" id="feature-a11y">
+          <div class="feature-card__icon" aria-hidden="true">✓</div>
+          <h3 class="feature-card__title">ACCESSIBLE</h3>
+          <p class="feature-card__desc">Keyboard navigable. WCAG AA contrast ratios. 4px dashed red focus outlines keep the raw aesthetic intact.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- SHOWCASE -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="showcase" class="section showcase">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">003 — SHOWCASE</span>
+        <h2 class="section__title">SEE THE<br>CONTRADICTION<span class="red">.</span></h2>
+        <p class="section__desc">Watch the navbar transform as you scroll. Hover over the links. Feel the tension between glass and concrete.</p>
+      </div>
+      <div class="showcase__grid">
+        <div class="showcase__card showcase__card--wide" id="showcase-states">
+          <div class="showcase__card-label">LIVE DEMO</div>
+          <h3>STATE TRANSITIONS</h3>
+          <p>At the top: translucent glass, minimal borders. After scrolling: hardened shell — opaque glass, brutal shadow, maximum contrast.</p>
+          <div class="showcase__demo">
+            <div class="showcase__mini-nav showcase__mini-nav--glass">
+              <span>GLASS STATE</span>
+              <div class="showcase__mini-dots"><span></span><span></span><span></span></div>
+            </div>
+            <div class="showcase__transition-arrow" aria-hidden="true">↓ SCROLL ↓</div>
+            <div class="showcase__mini-nav showcase__mini-nav--brutal">
+              <span>BRUTAL STATE</span>
+              <div class="showcase__mini-dots"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="showcase__card" id="showcase-hover">
+          <div class="showcase__card-label">INTERACTION</div>
+          <h3>HOVER INVERSION</h3>
+          <p>Move your cursor over any nav link. The background snaps to black, text flips to red. No easing. Just reaction.</p>
+        </div>
+        <div class="showcase__card" id="showcase-mobile">
+          <div class="showcase__card-label">RESPONSIVE</div>
+          <h3>MOBILE BRUTAL</h3>
+          <p>Resize to &lt;768px. The hamburger is red, thick, unapologetic. The overlay is full-bleed glass.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- TESTIMONIALS -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">004 — VOICES</span>
+        <h2 class="section__title">WHAT THEY<br>SAID<span class="red">.</span></h2>
+        <p class="section__desc">Reactions from designers and developers who experienced the glass-brutalist contradiction.</p>
+      </div>
+      <div class="testimonials__grid">
+        <blockquote class="testimonial-card" id="testimonial-1">
+          <p class="testimonial-card__quote">"It shouldn't work — glass and brutalism are opposites. But it does. The nav is the most memorable UI element I've shipped this year."</p>
+          <footer class="testimonial-card__author">
+            <span class="testimonial-card__avatar" aria-hidden="true">AK</span>
+            <div>
+              <cite class="testimonial-card__name">ALEX KENSINGTON</cite>
+              <span class="testimonial-card__role">Lead Designer, PixelForge</span>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card" id="testimonial-2">
+          <p class="testimonial-card__quote">"The hover inversions are addictive. Users actually play with the nav before navigating. Engagement is through the roof."</p>
+          <footer class="testimonial-card__author">
+            <span class="testimonial-card__avatar" aria-hidden="true">JR</span>
+            <div>
+              <cite class="testimonial-card__name">JORDAN RIVERA</cite>
+              <span class="testimonial-card__role">Frontend Engineer, NovaTech</span>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card" id="testimonial-3">
+          <p class="testimonial-card__quote">"Passed our a11y audit first try. The dashed red focus outlines are genius — brutal and accessible in one stroke."</p>
+          <footer class="testimonial-card__author">
+            <span class="testimonial-card__avatar" aria-hidden="true">SM</span>
+            <div>
+              <cite class="testimonial-card__name">SAM MORALES</cite>
+              <span class="testimonial-card__role">Product Manager, AccessFirst</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- CONTACT / CTA -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">005 — JOIN</span>
+        <h2 class="section__title">BUILD WITH<br>US<span class="red">.</span></h2>
+        <p class="section__desc">Ready to break the mold? Drop us a line.</p>
+      </div>
+      <form class="contact__form" id="contact-form" aria-label="Contact form" onsubmit="return false;">
+        <div class="contact__form-row">
+          <div class="contact__field">
+            <label for="contact-name" class="contact__label">NAME</label>
+            <input type="text" id="contact-name" class="contact__input" placeholder="Your name" required>
+          </div>
+          <div class="contact__field">
+            <label for="contact-email" class="contact__label">EMAIL</label>
+            <input type="email" id="contact-email" class="contact__input" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div class="contact__field">
+          <label for="contact-message" class="contact__label">MESSAGE</label>
+          <textarea id="contact-message" class="contact__textarea" placeholder="Tell us what you're building…" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" id="contact-submit">SEND MESSAGE →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- FOOTER -->
+  <!-- ═══════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p>© 2026 BRUT<span class="red">.</span>NAV — RAW BY DESIGN</p>
+      <div class="footer__links">
+        <a href="#hero" id="footer-link-privacy">PRIVACY</a>
+        <a href="#hero" id="footer-link-terms">TERMS</a>
+        <a href="#hero" id="footer-link-source">SOURCE</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
