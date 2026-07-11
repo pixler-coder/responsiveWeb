@@ -154,7 +154,10 @@ Override these in `:root` to reskin the entire system.
 > **Note:** `backdrop-filter` requires a Chromium 76+, Firefox 103+, or Safari 14+ browser. Older browsers will see a solid fallback background.
 
 ---
+## ✦ webLink
+[text](https://brutnev.netlify.app/)
 
+---
 ## ✦ License
 
 © 2026 BRUT.NAV — RAW BY DESIGN
